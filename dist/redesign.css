@@ -18,12 +18,12 @@ body header{background:#fff;border-bottom:1px solid var(--hair)}
 /* 홈 */
 body.entry-view{background:var(--paper2)}
 /* 제목: 상단바와 카드 사이 공간의 세로 중앙 */
-.entry-shell .site-title{flex:1 1 auto;min-height:0;display:grid;place-items:center;
+.entry-shell .site-title{flex:0 0 auto;height:clamp(92px,17vh,172px);display:grid;place-items:center;
  font-family:var(--body-font);font-weight:800;text-transform:uppercase;letter-spacing:-.012em;
  color:var(--ink);font-size:clamp(23px,3vw,40px);line-height:1.12;padding:12px 16px;margin:0}
 .entry-stage{--card-width:min(800px,76vw);--card-gap:56px;padding:0 0 44px;
- flex:0 0 auto;height:min(584px,74vh)}
-.entry-slide{height:min(540px,100%)}
+ flex:1 1 auto;height:auto;min-height:0}
+.entry-slide{height:min(720px,100%)}
 .entry-slide .course{border-radius:0;background:#fff;border:1px solid var(--hair);
  box-shadow:0 18px 44px rgba(16,21,26,.07);position:relative}
 .entry-slide .course::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:var(--accent);z-index:3}
@@ -93,8 +93,9 @@ body .toc a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(
  body .sport-hero .stats{flex-wrap:nowrap;padding-left:0}
  body .sport-hero .stats>div{padding-right:12px;margin-right:12px}
  body .sport-hero .sport-heading{padding-left:14px}
- .entry-shell .site-title{font-size:clamp(20px,6.4vw,28px);padding:10px 14px}
- .entry-stage{--card-width:calc(100vw - 72px);--card-gap:26px;padding:0 0 38px;height:min(560px,70vh)}
+ .entry-shell .site-title{font-size:clamp(20px,6.4vw,28px);padding:8px 14px;height:clamp(74px,19vh,160px)}
+ .entry-stage{--card-width:calc(100vw - 72px);--card-gap:26px;padding:0 0 38px}
+ .entry-slide{height:min(600px,100%)}
  .entry-slide .course-art{padding:34px 16px 14px}
  .entry-slide .course-art .tag{left:18px;top:14px;font-size:10px}
  .entry-slide .course-copy{padding:18px 18px 18px}
