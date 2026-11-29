@@ -1,0 +1,103 @@
+/* B안 — COURT : 라이트 스포티 */
+@font-face{font-family:'RB Display';src:url('assets/fonts/anton-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--ink:#10151a;--paper:#ffffff;--paper2:#f1f3f5;--dim:#6d7a85;
+ --hair:rgba(16,21,26,.13);--disp:'RB Display',Impact,sans-serif;
+ --mono:ui-monospace,'SF Mono',Menlo,monospace}
+body{background:var(--paper)}
+
+/* 상단바 */
+body header{background:#fff;border-bottom:1px solid var(--hair)}
+.nav-wrap{max-width:1360px;padding:0 clamp(14px,2.2vw,30px)}
+.nav-wrap nav{background:none;border-radius:0;padding:0;gap:0;
+ grid-template-columns:repeat(5,auto);justify-content:center}
+.nav-wrap nav a{border-radius:0;background:none;color:var(--dim);font-size:15px;font-weight:700;
+ letter-spacing:-.01em;padding:17px clamp(14px,2vw,30px);border-bottom:3px solid transparent}
+.nav-wrap nav a:hover{background:none;color:var(--ink)}
+.nav-wrap nav a.active{background:none;color:var(--ink);border-bottom-color:var(--accent)}
+
+/* 홈 */
+body.entry-view{background:var(--paper2)}
+.entry-shell .site-title{font-family:var(--disp);font-weight:400;text-transform:uppercase;
+ letter-spacing:.05em;color:var(--ink);font-size:clamp(19px,1.9vw,26px);padding:18px 16px 10px}
+.entry-stage{--card-width:min(800px,76vw);--card-gap:56px;padding:10px 0 48px}
+.entry-slide{height:min(540px,100%)}
+.entry-slide .course{border-radius:0;background:#fff;border:1px solid var(--hair);
+ box-shadow:0 18px 44px rgba(16,21,26,.07);position:relative}
+.entry-slide .course::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:var(--accent);z-index:3}
+.entry-slide.is-current .course:hover{box-shadow:0 22px 52px rgba(16,21,26,.11)}
+.entry-slide .course-art{background:var(--paper2);padding:46px 30px 20px}
+.entry-slide .course-art svg{max-height:290px}
+.entry-slide .course-art .tag{background:none;color:var(--accent);font-family:var(--mono);font-size:11px;
+ letter-spacing:.3em;font-weight:700;top:18px;left:30px;padding:0}
+.entry-slide .course-copy{background:#fff;border-top:1px solid var(--hair);padding:22px 30px 22px}
+.entry-slide .course-copy h2{color:var(--ink);font-size:clamp(30px,3.4vw,44px);font-weight:900;
+ letter-spacing:-.05em;line-height:1;margin:0 0 11px}
+.entry-slide .course-copy p{color:var(--dim);font-size:15px;line-height:1.6;margin:0 0 16px}
+.entry-slide .course-meta{justify-content:flex-start;gap:34px;border-top:1px solid var(--hair);padding-top:14px}
+.entry-slide .course-meta span{font-family:var(--disp);font-size:25px;letter-spacing:.01em;color:var(--ink)}
+.entry-arrow{border-radius:0;width:46px;height:46px;background:#fff;border:1px solid var(--hair);
+ color:var(--ink);box-shadow:none;backdrop-filter:none}
+.entry-position{font-family:var(--mono);font-size:11px;letter-spacing:.26em;color:var(--dim)}
+
+/* 종목 화면 */
+main{max-width:1360px;padding:0 clamp(16px,2.2vw,30px)}
+body .back-to-cards{display:block;color:var(--dim);font-family:var(--mono);font-size:10.5px;
+ letter-spacing:.24em;text-transform:uppercase;padding:16px 0 0}
+body .sport-hero{display:grid;position:relative;background:#fff;
+ grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:auto auto;
+ grid-template-areas:'heading photos' 'stats photos';gap:16px clamp(22px,3vw,50px);align-items:end;
+ padding:22px 0 34px;border-bottom:1px solid var(--hair)}
+body .sport-hero .sport-heading{grid-area:heading;align-self:end;position:relative;padding-left:20px}
+body .sport-hero .sport-heading::before{content:'';position:absolute;left:0;top:4px;bottom:4px;
+ width:5px;background:var(--accent)}
+body .sport-hero .stats{grid-area:stats}
+body .sport-hero .photo-mosaic{grid-area:photos;align-self:center;height:clamp(280px,25vw,350px)}
+.sport-hero .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--accent);font-weight:700}
+.sport-hero h1{font-size:clamp(42px,5.4vw,76px);font-weight:900;letter-spacing:-.055em;line-height:.95;
+ color:var(--ink);margin:12px 0 13px}
+.sport-heading .tag{background:none;border:1px solid var(--hair);color:var(--dim);border-radius:0;
+ font-family:var(--mono);font-size:10px;letter-spacing:.2em;padding:6px 11px;font-weight:400}
+.sport-hero .stats{display:flex;gap:0;margin-top:22px;border-top:2px solid var(--ink);flex-wrap:nowrap;padding-left:20px}
+.sport-hero .stats>div{flex:1;padding:15px 18px 0 0;border-right:1px solid var(--hair);margin-right:18px}
+.sport-hero .stats>div:last-child{border-right:0;margin-right:0}
+.sport-hero .stats strong{font-family:var(--disp);font-size:clamp(26px,2.9vw,40px);font-weight:400;
+ color:var(--ink);letter-spacing:.005em;line-height:1}
+.sport-hero .stats span{margin-top:7px;font-size:12px;color:var(--dim)}
+.photo-mosaic a,.photo-mosaic img,.photo-mosaic>*{border-radius:0}
+
+/* 목차 */
+body .toc{background:#fff;border:0;border-bottom:1px solid var(--hair);border-radius:0;
+ margin:0 calc(50% - 50vw) 0;padding:0 max(calc(50vw - 650px),clamp(16px,2.2vw,30px));
+ position:sticky;top:var(--header-height,56px);z-index:15}
+body .toc-links{gap:0;flex-wrap:nowrap;overflow-x:auto}
+body .toc a{padding:13px 14px;font-size:13px;font-weight:600;color:#5c6a73;white-space:nowrap;
+ border-bottom:2px solid transparent}
+body .toc a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(--accent)}
+
+/* 본문 */
+.chapter{padding-top:clamp(30px,4.4vh,52px)}
+.chapter-title{display:flex;align-items:baseline;gap:13px;border-bottom:2px solid var(--ink);padding-bottom:11px}
+.chapter-title .num{background:none;color:var(--accent);font-family:var(--disp);font-size:19px;
+ padding:0;border-radius:0;letter-spacing:.04em}
+.chapter h2{font-size:clamp(20px,2vw,27px);font-weight:800;letter-spacing:-.035em;margin:0}
+.card{border-radius:0;border:1px solid var(--hair);background:#fff}
+.card h3{font-weight:800;letter-spacing:-.025em}
+
+@media(max-width:700px){
+ body .sport-hero{grid-template-columns:minmax(0,1fr);grid-template-areas:'heading' 'photos' 'stats';
+  gap:16px;padding:16px 0 24px}
+ body .sport-hero .photo-mosaic{height:240px}
+ body .sport-hero .stats{flex-wrap:nowrap;padding-left:0}
+ body .sport-hero .stats>div{padding-right:12px;margin-right:12px}
+ body .sport-hero .sport-heading{padding-left:14px}
+ .entry-stage{--card-width:calc(100vw - 72px);--card-gap:26px}
+ .entry-slide .course-art{padding:34px 16px 14px}
+ .entry-slide .course-art .tag{left:18px;top:14px;font-size:10px}
+ .entry-slide .course-copy{padding:18px 18px 18px}
+ .entry-slide .course-copy h2{font-size:28px}
+ .entry-slide .course-copy p{font-size:14px}
+ .entry-slide .course-meta span{font-size:21px}
+ .nav-wrap nav{grid-template-columns:repeat(5,1fr)}
+ .nav-wrap nav a{font-size:13px;padding:13px 4px}
+ .nav-wrap{padding:0 10px}
+}
