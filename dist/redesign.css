@@ -115,3 +115,12 @@ body .toc a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(
 @media(max-width:700px){
  .photo-mosaic img{object-position:var(--photo-position-mobile,var(--photo-position,50% 50%))}
 }
+
+/* Desktop crop adjustments only; keep the existing mobile art direction. */
+@media (min-width:701px) and (hover:hover) and (pointer:fine){
+ .photo-mosaic .scene-1 img[src$="/football-supplied-1.png"]{object-position:50% 50%}
+ .photo-mosaic .scene-1 img[src$="/rugby-supplied-1.png"]{object-position:50% 50%}
+ .photo-mosaic .scene-1 img[src$="/hockey-supplied-1.png"]{object-position:50% 70%}
+ .photo-mosaic .scene-1 img[src$="/polo-supplied-1.png"]{object-position:50% 80%}
+ .photo-mosaic .scene-3 img[src$="/polo-supplied-3.png"]{object-position:50% 80%}
+}
