@@ -109,3 +109,9 @@ body .toc a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(
  .nav-wrap nav a{font-size:13px;padding:13px 4px}
  .nav-wrap{padding:0 10px}
 }
+
+/* Art direction only: preserve every existing photo frame and grid dimension. */
+.photo-mosaic img{object-position:var(--photo-position,50% 50%)}
+@media(max-width:700px){
+ .photo-mosaic img{object-position:var(--photo-position-mobile,var(--photo-position,50% 50%))}
+}

@@ -8,10 +8,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 10%",
       "width": 862,
       "height": 575,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 12%"
     },
     {
       "src": "assets/photos/football-supplied-2.png",
@@ -21,10 +22,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 20%",
       "width": 780,
       "height": 520,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "35% 50%"
     },
     {
       "src": "assets/photos/football-supplied-3.png",
@@ -34,10 +36,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "width": 900,
       "height": 900,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 35%"
     }
   ],
   "rugby": [
@@ -49,10 +52,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 0%",
       "width": 1024,
       "height": 676,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 10%"
     },
     {
       "src": "assets/photos/rugby-supplied-2.png",
@@ -62,10 +66,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 45%",
       "width": 2560,
       "height": 1707,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 45%"
     },
     {
       "src": "assets/photos/rugby-supplied-3.png",
@@ -78,7 +83,8 @@ window.PHOTOS={
       "position": "50% 50%",
       "width": 1200,
       "height": 684,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "55% 50%"
     }
   ],
   "hockey": [
@@ -90,10 +96,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 20%",
       "width": 1000,
       "height": 666,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 35%"
     },
     {
       "src": "assets/photos/hockey-supplied-2.png",
@@ -103,10 +110,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 30%",
       "width": 612,
       "height": 408,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "65% 50%"
     },
     {
       "src": "assets/photos/hockey-supplied-3.png",
@@ -116,10 +124,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 65%",
       "width": 708,
       "height": 472,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "20% 50%"
     }
   ],
   "volleyball": [
@@ -131,10 +140,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 0%",
       "width": 1000,
       "height": 666,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 0%"
     },
     {
       "src": "assets/photos/volleyball-supplied-2.png",
@@ -144,10 +154,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 42%",
+      "position": "50% 40%",
       "width": 1280,
       "height": 1920,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "55% 35%"
     },
     {
       "src": "assets/photos/volleyball-supplied-3.png",
@@ -157,10 +168,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 42%",
+      "position": "50% 0%",
       "width": 1400,
       "height": 1977,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 0%"
     }
   ],
   "polo": [
@@ -172,10 +184,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 0%",
       "width": 1500,
       "height": 1000,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 10%"
     },
     {
       "src": "assets/photos/polo-supplied-2.png",
@@ -185,10 +198,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "width": 426,
       "height": 639,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 25%"
     },
     {
       "src": "assets/photos/polo-supplied-3.png",
@@ -198,10 +212,11 @@ window.PHOTOS={
       "author": "사용자 제공",
       "license": "원본 권리 표기 유지",
       "licenseUrl": "",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "width": 800,
       "height": 1200,
-      "provided": true
+      "provided": true,
+      "mobilePosition": "50% 30%"
     }
   ]
 };
